@@ -1,0 +1,6 @@
+{
+  "name": "sg.tutor Prototype",
+  "description": "Interactive prototype for sg.tutor featuring the unified web app, @SGTutor_Bot relay chat, and @SGTutor_Jobs broadcast channel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
